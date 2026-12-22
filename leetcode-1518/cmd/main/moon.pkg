@@ -1,0 +1,5 @@
+// import {
+//   "username/leetcode-1518" @lib,
+// }
+
+pkgtype(kind: "executable")

@@ -1,0 +1,5 @@
+// import {
+//   "username/simd" @lib,
+// }
+
+pkgtype(kind: "executable")

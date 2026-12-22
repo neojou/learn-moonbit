@@ -1,0 +1,11 @@
+import {
+  "moonbitlang/core/simd" @core_simd,
+  "moonbitlang/core/bench",
+  "moonbitlang/core/buffer",
+} for "test"
+
+warnings = "-14"
+
+options(
+  "allow-experimental-packages": ["moonbitlang/core/simd"],
+)
