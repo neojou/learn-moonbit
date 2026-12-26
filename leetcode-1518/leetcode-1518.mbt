@@ -39,19 +39,7 @@ pub fn num_water_bottles2(num_bottles: Int, num_exchange: Int) -> Int {
     }
 }
 
-pub fn num_water_bottles3(num_bottles : Int, num_exchange : Int) -> Int {
-  for num_empty = num_bottles, num_drunk = num_bottles {
-    if num_empty < num_exchange {
-      break num_drunk
-    } else {
-      let new_bottles = num_empty / num_exchange
-      let rem_empty = num_empty % num_exchange
-      continue new_bottles + rem_empty, num_drunk + new_bottles
-    }
-  }
-}
-
-pub fn num_water_bottles4(num_bottles: Int, num_exchange: Int) -> Int {
+pub fn num_water_bottles3(num_bottles: Int, num_exchange: Int) -> Int {
     fn drink(num_empty: Int, num_drunk: Int) -> Int {
         if num_empty < num_exchange {
             num_drunk
@@ -62,6 +50,18 @@ pub fn num_water_bottles4(num_bottles: Int, num_exchange: Int) -> Int {
         }
     }
     drink(num_bottles, num_bottles)
+}
+
+pub fn num_water_bottles4(num_bottles : Int, num_exchange : Int) -> Int {
+  for num_empty = num_bottles, num_drunk = num_bottles {
+    if num_empty < num_exchange {
+      break num_drunk
+    } else {
+      let new_bottles = num_empty / num_exchange
+      let rem_empty = num_empty % num_exchange
+      continue new_bottles + rem_empty, num_drunk + new_bottles
+    }
+  }
 }
 
 pub fn num_water_bottles5(num_bottles: Int, num_exchange: Int) -> Int {

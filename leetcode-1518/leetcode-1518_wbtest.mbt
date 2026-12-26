@@ -22,8 +22,8 @@ test "benchmark num_water_bottles" (b : @bench.T) {
 
     run("v1_exchange_one_only_each_time", num_water_bottles1)
     run("v2_video_loop", num_water_bottles2)
-    run("v3_refine_loop", num_water_bottles3)
-    run("v4_recursive", num_water_bottles4)
+    run("v3_recursive", num_water_bottles3)
+    run("v4_refine_loop", num_water_bottles4)
     run("v5_formula", num_water_bottles5)
 }
 
@@ -60,8 +60,8 @@ fn[S : Solver] run_bench(b : @bench.T, name : String, solver : S) -> Unit {
 test "benchmark num_water_bottles_monomorphized" (b : @bench.T) {
   run_bench(b, "v1_exchange_one_only_each_time", V1::{})
   run_bench(b, "v2_video_loop", V2::{})
-  run_bench(b, "v3_refine_loop", V3::{})
-  run_bench(b, "v4_recursive", V4::{})
+  run_bench(b, "v3_recursive", V3::{})
+  run_bench(b, "v4_refine_loop", V4::{})
   run_bench(b, "v5_formula", V5::{})
 }
 
